@@ -1,4 +1,4 @@
-# Hi, I'm NimaVahedi777 👋
+# Hi, I'm Nima Vahedi 👋
 
 **Fashion & beauty photographer and videographer** — I shoot, edit and color fashion and beauty work, use AI in my creative workflow, and teach what I do through courses.
 
