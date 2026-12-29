@@ -1,6 +1,6 @@
 # Hi, I'm NimaVahedi777 👋
 
-**Designer & creative content maker** — I design visuals, build brands, and make content, often with AI tools in the loop.
+**Fashion & beauty photographer and videographer** — I shoot, edit and color fashion and beauty work, use AI in my creative workflow, and teach what I do through courses.
 
 🌱 Started building in public on GitHub on **December 28, 2026**.
 
@@ -8,14 +8,15 @@
 
 ### 🎨 What I do
 
-- **Graphic design** — posters, social media visuals, layouts
-- **Branding** — logos, color systems, visual identity
-- **Content creation** — short-form video, motion, storytelling
-- **AI-assisted creativity** — image and video generation, creative workflows
+- **Fashion & beauty photography** — editorial, campaign and portrait shoots
+- **Fashion & beauty videography** — fashion films, beauty videos and short-form content
+- **Editing & color grading** — post-production in DaVinci Resolve and Premiere Pro
+- **AI** — AI-assisted image and video workflows
+- **Courses** — teaching photography, video and editing
 
 ### 🧰 Tools
 
-`Figma` · `Photoshop` · `Illustrator` · `DaVinci Resolve` · `AI image & video tools` · `HTML/CSS`
+`DaVinci Resolve` · `Adobe Premiere Pro` · `Adobe Photoshop` · `AI`
 
 ### 📂 Where to look
 
@@ -28,7 +29,7 @@
 
 - Building my portfolio in public
 - Logging something I learn every few days
-- Exploring how design, content and AI fit together
+- Exploring how fashion, beauty and AI fit together
 
 ---
 
